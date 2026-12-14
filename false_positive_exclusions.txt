@@ -6,11 +6,11 @@ Archive.org
 Championat
 Chatujme.cz
 Codolio
-DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
 Hashnode
+Houzz
 Hubski
 Instapaper
 Linktree
@@ -32,7 +32,6 @@ Trakt
 TryHackMe
 Velomania
 Vero
-WordPress
 YandexMusic
 authorSTREAM
 dailykos
