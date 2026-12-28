@@ -1,10 +1,8 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -12,6 +10,8 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+GitHub
+HackerOne
 Hashnode
 Hubski
 Instapaper
@@ -45,4 +45,3 @@ interpals
 mercadolivre
 opennet
 social.tchncs.de
-xHamster
